@@ -1,0 +1,6 @@
+{
+  "name": "Manual y Simulador de Auditoría",
+  "description": "Plataforma educativa con audio-guía profesional, explicaciones dinámicas de IA y casos prácticos interactivos de auditoría de TI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
